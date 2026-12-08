@@ -86,8 +86,3 @@ O limite pode ser ajustado na constante `LIMITE_FALHAS`.
 ## O que aprendi
 
 <!-- Preencha com suas palavras, 3 a 5 linhas. Exemplo de ponto de partida: o que é uma expressão regular, por que o login aceito depois das falhas é mais grave, e por que dados sintéticos com seed fixa tornam o teste reproduzível. -->
-
-## Autora
-
-**[Seu nome]** | Estudante de Ciência da Computação | Cibersegurança e Cloud
-[LinkedIn](https://www.linkedin.com/in/seu-perfil) · [GitHub](https://github.com/seu-usuario)
